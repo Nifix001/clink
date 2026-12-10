@@ -1,6 +1,7 @@
 skip_local_validator = true
 
 [toolchain]
+anchor_version = "0.31.1"
 
 [features]
 resolution = true
@@ -14,6 +15,6 @@ cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
-test = "cargo test"
+test = "yarn test"
 
 [hooks]
