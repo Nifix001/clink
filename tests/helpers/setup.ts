@@ -1,4 +1,10 @@
 import * as anchor from "@coral-xyz/anchor";
+import fs from "fs";
+import path from "path";
+import os from "os";
+
+import { BN } from "@coral-xyz/anchor";
+import { address } from "@solana/kit";
 
 import { LiteSVM } from "litesvm";
 
@@ -6,10 +12,6 @@ import {
   Keypair,
   PublicKey,
 } from "@solana/web3.js";
-
-import fs from "fs";
-import path from "path";
-import os from "os";
 
 import { Clink } from "../../target/types/clink";
 import IDL from "../../target/idl/clink.json";
@@ -30,6 +32,10 @@ import {
 import {
   getProfilePda,
   getHandlePda,
+    getRequestPda,
+  getRequestCounterPda,
+  getConfigPda,
+  getCirclePda,
 } from "./pda";
 
 import {
@@ -39,7 +45,6 @@ import {
 } from "./compat";
 import { execSync } from "child_process";
 
-import { getConfigPda } from "./pda";
 import { assertSuccess } from "./transaction";
 
 export function loadDeployer(): Keypair {
@@ -252,3 +257,98 @@ export function fetchHandle(
   };
 }
 
+export function fetchRequest(
+  env: TestEnvironment,
+  requester: PublicKey,
+  requestId: bigint
+) {
+  const [requestPda] = getRequestPda(
+    requester,
+    requestId
+  );
+
+  const account = env.svm.getAccount(
+    address(requestPda.toBase58())
+  );
+
+  if (!account.exists) {
+    throw new Error("Request account does not exist");
+  }
+
+  return env.program.coder.accounts.decode(
+    "request",
+    Buffer.from(account.data)
+  ) as {
+    requester: PublicKey;
+    payer: PublicKey;
+    requestId: BN;
+    amount: BN;
+    status: { open: {} } | { paid: {} };
+    bump: number;
+  };
+}
+
+export function fetchRequestCounter(
+  env: TestEnvironment,
+  requester: PublicKey
+) {
+  const [counterPda] = getRequestCounterPda(
+    requester
+  );
+
+  const account = env.svm.getAccount(
+    address(counterPda.toBase58())
+  );
+
+  if (!account.exists) {
+    throw new Error(
+      "Request counter account does not exist"
+    );
+  }
+
+  return env.program.coder.accounts.decode(
+    "requestCounter",
+    Buffer.from(account.data)
+  ) as {
+    requester: PublicKey;
+    nextRequestId: BN;
+    bump: number;
+  };
+}
+
+export function fetchCircle(
+  env: TestEnvironment,
+  organiser: PublicKey,
+  circleId: bigint
+) {
+  const [circlePda] = getCirclePda(
+    organiser,
+    circleId
+  );
+
+  const account = env.svm.getAccount(
+    address(circlePda.toBase58())
+  );
+
+  if (!account.exists) {
+    throw new Error("Circle account does not exist");
+  }
+
+  return env.program.coder.accounts.decode(
+    "circle",
+    Buffer.from(account.data)
+  ) as {
+    organiser: PublicKey;
+    circleId: BN;
+    mint: PublicKey;
+    contribution: BN;
+    members: PublicKey[];
+    memberCount: number;
+    paid: boolean[];
+    round: number;
+    roundLength: BN;
+    roundEndsAt: BN;
+    status: { active: {} } | { completed: {} };
+    bump: number;
+  };
+}

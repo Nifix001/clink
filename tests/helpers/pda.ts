@@ -10,6 +10,12 @@ import {
   CIRCLE_SEED,
 } from "./constants";
 
+import {
+  getAssociatedTokenAddressSync,
+  TOKEN_PROGRAM_ID,
+  ASSOCIATED_TOKEN_PROGRAM_ID,
+} from "@solana/spl-token";
+
 export function getConfigPda() {
   return PublicKey.findProgramAddressSync(
     [CONFIG_SEED],
@@ -82,5 +88,18 @@ export function getCirclePda(
       circleIdBuffer,
     ],
     PROGRAM_ID
+  );
+}
+
+export function getCircleVault(
+  circle: PublicKey,
+  mint: PublicKey
+): PublicKey {
+  return getAssociatedTokenAddressSync(
+    mint,
+    circle,
+    true,
+    TOKEN_PROGRAM_ID,
+    ASSOCIATED_TOKEN_PROGRAM_ID
   );
 }
