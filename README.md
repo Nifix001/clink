@@ -34,15 +34,15 @@ Developed as a capstone project for the Turbin3 Solana Builders Cohort, Q4 2026.
 
 
 ### Tests Screeenshots
-![Clink test](/clink//docs/screenshots/test%20screenshot%201.png)
-![Clink test](/clink//docs/screenshots/test%20screenshot%202.png)
-![Clink test](/clink//docs/screenshots/test%20screenshot%203.png)
-![Clink test](/clink//docs/screenshots/test%20screenshot%204.png)
-![Clink test](/clink//docs/screenshots/test%20screenshot%205.png)
+![Clink test](/docs/screenshots/test%20screenshot%201.png)
+![Clink test](/docs/screenshots/test%20screenshot%202.png)
+![Clink test](/docs/screenshots/test%20screenshot%203.png)
+![Clink test](/docs/screenshots/test%20screenshot%204.png)
+![Clink test](docs/screenshots/test%20screenshot%205.png)
 
 ### Deployment evidence
 
-![Clink Devnet Deployment](/clink//docs/screenshots/devnet-deployment.png)
+![Clink Devnet Deployment](/docs/screenshots/devnet-deployment.png)
 
 ## 3. Problem Statement
 
