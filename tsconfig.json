@@ -13,6 +13,7 @@
   },
   "include": [
     "tests/**/*.ts",
+    "devnet-tests/**/*.ts",
     "target/types/**/*.ts"
   ],
   "exclude": ["node_modules"]

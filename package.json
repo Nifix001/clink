@@ -16,9 +16,13 @@
     "ts-node": "10.9.2",
     "typescript": "5.9.3"
   },
+  "resolutions": {
+    "@solana/web3.js": "1.98.4"
+  },
   "scripts": {
     "test": "ts-mocha -p ./tsconfig.json -t 1000000 'tests/**/*.test.ts'",
     "test:build": "anchor build && yarn test",
+    "test:devnet": "ts-mocha -p ./tsconfig.json -t 1000000 'devnet-tests/**/*.test.ts'",
     "typecheck": "tsc --noEmit"
   }
 }

@@ -1,0 +1,6 @@
+[fuzz.metrics]
+enabled = true
+
+[[fuzz.programs]]
+address = "8Sfb2T7Mg5hwUgH5cWUkrY9THvfZNYCDjTyUVRGcdcnJ"
+program = "/home/nifix/work/Q4_26_Builder_oluwanifemiAgbaje/Capstone/clink/target/deploy/clink.so"

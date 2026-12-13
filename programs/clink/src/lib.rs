@@ -121,3 +121,10 @@ pub mod clink {
     }
 
 }
+
+//==============================================================================
+// solana program close 5ETp512UqruC3JZmL5QV3myQgU7TEDaQMvSBN6HYVHxG
+// ==============================================================================
+// Program Id: 8Sfb2T7Mg5hwUgH5cWUkrY9THvfZNYCDjTyUVRGcdcnJ
+
+// Signature: 3hKn5btU4o33yA6KvGxKJUyvhK6sePHQYHWTyUnjdc5KdN1XKtRqxB472TNrgNzhEVudcLbYjdpUTEoMMANhiFbE

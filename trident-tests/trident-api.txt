@@ -1,0 +1,589 @@
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/error.rs:18:    pub fn with_message(message: &str) -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/error.rs-19-        Self::CustomMessage(message.to_string())
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/error.rs-20-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/error.rs-21-}
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs:49:    fn get_account(&mut self, key: &Pubkey) -> AccountSharedData;
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-50-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-51-    /// Get last blockhash
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-52-    fn get_last_blockhash(&self) -> Hash;
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-53-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-54-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-55-    /// Send a transaction and return until the transaction has been finalized or rejected.
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-56-    fn _process_instructions(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-57-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-58-        _instructions: &[Instruction],
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/traits/fuzz_client.rs-59-    ) -> trident_svm::prelude::solana_svm::transaction_processor::LoadAndExecuteSanitizedTransactionsOutput;
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs:12:    pub fn set_pubkey(&mut self, pubkey: Pubkey) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-13-        self.pubkey = pubkey;
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-14-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs:15:    pub fn get_pubkey(&self) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-16-        self.pubkey
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-17-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-18-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-19-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-20-impl From<AccountId> for TridentPubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-21-    fn from(account_id: AccountId) -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-22-        Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-23-            account_id,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-24-            pubkey: Pubkey::default(),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_pubkey.rs-25-        }
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs:113:    fn get_account(&mut self, key: &Pubkey) -> AccountSharedData {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-114-        trident_svm::trident_svm::TridentSVM::get_account(self, key).unwrap_or_default()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-115-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-116-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-117-    fn get_last_blockhash(&self) -> Hash {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-118-        panic!("Not yet implemented for TridentSVM");
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-119-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-120-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-121-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-122-    fn _process_instructions(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/fuzz_client_impl.rs-123-        &mut self,
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:15:pub struct AccountsStorage {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-16-    accounts: HashMap<AccountId, Pubkey>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-17-    _max_accounts: u8,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-18-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-19-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-20-impl Default for AccountsStorage {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-21-    fn default() -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-22-        Self::new(2)
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-23-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-24-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-25-
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:27:    pub fn new(max_accounts: u8) -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-28-        let accounts: HashMap<AccountId, Pubkey> = HashMap::new();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-29-        Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-30-            accounts,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-31-            _max_accounts: max_accounts,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-32-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-33-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-34-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:35:    pub fn is_empty(&self) -> bool {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-36-        self.accounts.is_empty()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-37-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-38-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:39:    pub fn get_or_create(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-40-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-41-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-42-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-43-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-44-        account_metadata: Option<AccountMetadata>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-45-    ) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-46-        match self.accounts.get(&account_id) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-47-            Some(address) => *address,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-48-            None => {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-49-                let address = self.get_or_create_address(seeds, trident);
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:75:    pub fn get_or_create_token_account(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-76-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-77-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-78-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-79-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-80-        mint: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-81-        owner: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-82-        amount: u64,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-83-        delegate: Option<Pubkey>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-84-        delegated_amount: u64,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-85-        close_authority: Option<Pubkey>,
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:116:    pub fn get_or_create_mint_account(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-117-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-118-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-119-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-120-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-121-        decimals: u8,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-122-        owner: &Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-123-        freeze_authority: Option<Pubkey>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-124-    ) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-125-        match self.accounts.get(&account_id) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-126-            Some(address) => *address,
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:150:    pub fn get_or_create_delegated_account(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-151-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-152-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-153-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-154-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-155-        voter_pubkey: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-156-        staker: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-157-        withdrawer: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-158-        stake: u64,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-159-        activation_epoch: solana_sdk::clock::Epoch,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-160-        deactivation_epoch: Option<solana_sdk::clock::Epoch>,
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:193:    pub fn get_or_create_initialized_account(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-194-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-195-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-196-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-197-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-198-        staker: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-199-        withdrawer: Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-200-        lockup: Option<solana_stake_program::stake_state::Lockup>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-201-    ) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-202-        match self.accounts.get(&account_id) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-203-            Some(address) => *address,
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs:228:    pub fn get_or_create_vote_account(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-229-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-230-        account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-231-        trident: &mut Trident,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-232-        seeds: Option<PdaSeeds>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-233-        node_pubkey: &Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-234-        authorized_voter: &Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-235-        authorized_withdrawer: &Pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-236-        commission: u8,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-237-        clock: &solana_sdk::clock::Clock,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/account_storage.rs-238-    ) -> Pubkey {
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs:24:    pub fn new(lamports: u64, space: usize, owner: Pubkey) -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-25-        Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-26-            lamports,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-27-            space,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-28-            owner,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-29-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-30-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-31-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-32-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-33-pub struct PdaSeeds<'a> {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-34-    pub seeds: &'a [&'a [u8]],
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs:39:    pub fn new(seeds: &'a [&'a [u8]], program_id: Pubkey) -> Self {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-40-        Self { seeds, program_id }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-41-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-42-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-43-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-44-fn derive_pda(seeds: &[&[u8]], program_id: &Pubkey) -> Option<Pubkey> {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-45-    if let Some((address, _)) = Pubkey::try_find_program_address(seeds, program_id) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-46-        Some(address)
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-47-    } else {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-48-        None
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/accounts_storage/mod.rs-49-    }
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:11:pub struct TridentAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-12-    pub account_id: AccountId,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-13-    account_meta: Option<AccountMeta>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-14-    snapshot_before: Option<SnapshotAccount>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-15-    snapshot_after: Option<SnapshotAccount>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-16-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-17-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-18-impl TridentAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-19-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:20:    pub fn set_account_meta(&mut self, address: Pubkey, is_signer: bool, is_writable: bool) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-21-        if is_writable {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-22-            self.account_meta = Some(AccountMeta::new(address, is_signer));
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-23-        } else {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-24-            self.account_meta = Some(AccountMeta::new_readonly(address, is_signer));
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-25-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-26-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-27-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:28:    pub fn capture_before(&mut self, client: &mut impl FuzzClient) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-29-        if let Some(account_meta) = &self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-30-            let account = client.get_account(&account_meta.pubkey);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-31-            self.snapshot_before = Some(SnapshotAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-32-                address: account_meta.pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-33-                account,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-34-            });
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-35-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-36-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-37-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:38:    pub fn capture_after(&mut self, client: &mut impl FuzzClient) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-39-        if let Some(account_meta) = &self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-40-            let account = client.get_account(&account_meta.pubkey);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-41-            self.snapshot_after = Some(SnapshotAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-42-                address: account_meta.pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-43-                account,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-44-            });
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-45-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-46-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-47-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:48:    pub fn to_account_meta(&self) -> AccountMeta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-49-        match &self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-50-            Some(account_meta) => account_meta.clone(),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-51-            None => panic!("Account meta is not set"),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-52-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-53-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-54-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:55:    pub fn is_account_meta_set(&self) -> bool {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-56-        self.account_meta.is_some()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-57-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-58-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:59:    pub fn get_snapshot_before(&self) -> &SnapshotAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-60-        match &self.snapshot_before {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-61-            Some(snapshot) => snapshot,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-62-            None => panic!("Snapshot before is not set"),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-63-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-64-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:65:    pub fn get_snapshot_after(&self) -> &SnapshotAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-66-        match &self.snapshot_after {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-67-            Some(snapshot) => snapshot,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-68-            None => panic!("Snapshot after is not set"),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-69-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-70-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:71:    pub fn set_is_signer(&mut self) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-72-        match &mut self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-73-            Some(account_meta) => account_meta.is_signer = true,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-74-            None => self.account_meta = Some(AccountMeta::new_readonly(Pubkey::default(), true)),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-75-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-76-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:77:    pub fn set_is_writable(&mut self) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-78-        match &mut self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-79-            Some(account_meta) => account_meta.is_writable = true,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-80-            None => self.account_meta = Some(AccountMeta::new(Pubkey::default(), false)),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-81-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-82-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:83:    pub fn set_address(&mut self, address: Pubkey) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-84-        match &mut self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-85-            Some(account_meta) => account_meta.pubkey = address,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-86-            None => self.account_meta = Some(AccountMeta::new_readonly(address, false)),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-87-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-88-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:89:    pub fn pubkey(&self) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-90-        match &self.account_meta {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-91-            Some(account_meta) => account_meta.pubkey,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-92-            None => panic!("Account meta is not set"),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-93-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-94-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-95-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-96-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-97-impl std::fmt::Debug for TridentAccount {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-98-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-99-        match &self.account_meta {
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:119:    pub fn get_account(&self) -> &AccountSharedData {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-120-        &self.account
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-121-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:122:    pub fn pubkey(&self) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-123-        self.address
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-124-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:125:    pub fn data(&self) -> &[u8] {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-126-        self.account.data()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-127-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:128:    pub fn data_no_discriminator(&self) -> &[u8] {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-129-        if self.account.data().len() > 8 {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-130-            &self.account.data()[8..]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-131-        } else {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-132-            panic!("Account does not contain more than 8 bytes")
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-133-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-134-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:135:    pub fn lamports(&self) -> u64 {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-136-        self.account.lamports()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-137-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:138:    pub fn owner(&self) -> &Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-139-        self.account.owner()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-140-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:141:    pub fn executable(&self) -> bool {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-142-        self.account.executable()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-143-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs:144:    pub fn rent_epoch(&self) -> Epoch {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-145-        self.account.rent_epoch()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-146-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident_accounts.rs-147-}
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/lib.rs:100:        pub fn __llvm_profile_set_filename(filename: *const i8);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/lib.rs:101:        pub fn __llvm_profile_write_file() -> i32;
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/lib.rs:102:        pub fn __llvm_profile_reset_counters();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/lib.rs-103-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/lib.rs-104-}
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:40:    pub fn airdrop(&mut self, address: &Pubkey, amount: u64) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-41-        let mut account = self.client.get_account(address).unwrap_or_default();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-42-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-43-        account.set_lamports(account.lamports() + amount);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-44-        self.client.set_account_custom(address, &account);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-45-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:46:    pub fn get_client(&mut self) -> &mut impl FuzzClient {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-47-        &mut self.client
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-48-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-49-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-50-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-51-impl Trident {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-52-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:53:    pub fn _set_master_seed_for_debug(&mut self, seed: Seed) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-54-        self.rng.set_master_seed_for_debug(seed);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-55-        self.fuzzing_data.add_master_seed(&hex::encode(seed));
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-56-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-57-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-58-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:59:    pub fn _set_master_seed_and_thread_id(&mut self, seed: Seed, thread_id: usize) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-60-        self.rng.set_master_seed_and_thread_id(seed, thread_id);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-61-        self.fuzzing_data.add_master_seed(&hex::encode(seed));
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-62-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-63-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-64-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:65:    pub fn _next_iteration(&mut self) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-66-        self.client.clear_accounts();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-67-        self.rng.rotate_seed();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-68-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-69-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-70-    #[doc(hidden)]
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:71:    pub fn _get_fuzzing_data(&self) -> TridentFuzzingData {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-72-        self.fuzzing_data.clone()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-73-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-74-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-75-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-76-/// Fuzzing data related methods
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-77-impl Trident {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:78:    pub fn add_histogram_metric(&mut self, metric_name: &str, value: f64) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-79-        let metrics = std::env::var("FUZZING_METRICS");
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-80-        if metrics.is_ok() {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-81-            self.fuzzing_data.add_to_histogram(metric_name, value);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-82-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-83-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-84-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:85:    pub fn add_accumulator_metric(&mut self, metric_name: &str, value: f64) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-86-        let metrics = std::env::var("FUZZING_METRICS");
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-87-        if metrics.is_ok() {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-88-            self.fuzzing_data.add_to_accumulator(metric_name, value);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-89-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-90-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-91-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:92:    pub fn add_to_regression(&mut self, account: &Pubkey, account_name: &str) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-93-        let regression = std::env::var("FUZZING_REGRESSION");
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-94-        if regression.is_ok() {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-95-            let account_shared_data = self.client.get_account(account).unwrap_or_default();
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-96-            self.fuzzing_data.add_to_regression(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-97-                &hex::encode(self.rng.get_seed()),
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-98-                account_name,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-99-                &account_shared_data,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-100-            );
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-101-        }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-102-    }
+--
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:107:    pub fn gen_range<T, R>(&mut self, range: R) -> T
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-108-    where
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-109-        T: SampleUniform,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-110-        R: SampleRange<T>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-111-    {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-112-        self.rng.gen_range(range)
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-113-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-114-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:115:    pub fn gen_pubkey(&mut self) -> Pubkey {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-116-        self.rng.gen_pubkey()
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-117-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-118-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:119:    pub fn gen_string(&mut self, length: usize) -> String {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-120-        self.rng.gen_string(length)
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-121-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-122-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:123:    pub fn fill_bytes(&mut self, bytes: &mut [u8]) {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-124-        self.rng.fill_bytes(bytes);
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-125-    }
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-126-}
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-127-
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-128-/// Transaction execution related methods
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-129-impl Trident {
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs:130:    pub fn execute_transaction<T>(
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-131-        &mut self,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-132-        transaction: &mut T,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-133-        transaction_name_override: Option<&str>,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-134-    ) where
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-135-        T: TransactionHooks
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-136-            + TransactionGetters
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-137-            + TransactionSetters
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-138-            + TransactionPrivateMethods
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-139-            + std::fmt::Debug,
+/home/nifix/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/trident-fuzz-0.11.1/src/trident.rs-140-    {
+#![allow(dead_code)]
+
+use solana_sdk::account::AccountSharedData;
+use solana_sdk::hash::Hash;
+use solana_sdk::instruction::Instruction;
+use solana_sdk::pubkey::Pubkey;
+use solana_sdk::signature::Keypair;
+use solana_sdk::sysvar::Sysvar;
+
+#[cfg(any(feature = "syscall-v1", feature = "syscall-v2"))]
+use trident_svm::types::trident_entrypoint::TridentEntrypoint;
+use trident_svm::types::trident_program::TridentProgram;
+
+/// A trait providing methods to read and write (manipulate) accounts
+pub trait FuzzClient {
+    #[cfg(any(feature = "syscall-v1", feature = "syscall-v2"))]
+    /// Deploy program through its entrypoint
+    fn deploy_entrypoint(&mut self, program: TridentEntrypoint);
+
+    /// Deploy program as binary
+    fn deploy_program(&mut self, program: TridentProgram);
+
+    #[doc(hidden)]
+    /// Create a new client
+    fn new_client() -> Self;
+
+    /// Get sysvar
+    fn get_sysvar<T: Sysvar>(&self) -> T;
+
+    /// Warp to specific epoch
+    fn warp_to_epoch(&mut self, warp_epoch: u64);
+
+    /// Warp to specific slot
+    fn warp_to_slot(&mut self, warp_slot: u64);
+
+    /// Warp to specific timestamp
+    fn warp_to_timestamp(&mut self, warp_timestamp: i64);
+
+    /// Forward in time by the desired number of seconds
+    fn forward_in_time(&mut self, seconds: i64);
+
+    /// Create or overwrite an account
+    fn set_account_custom(&mut self, address: &Pubkey, account: &AccountSharedData);
+
+    /// Get the Keypair of the client's payer account
+    fn payer(&self) -> Keypair;
+
+    /// Get the account at the given address
+    fn get_account(&mut self, key: &Pubkey) -> AccountSharedData;
+
+    /// Get last blockhash
+    fn get_last_blockhash(&self) -> Hash;
+
+    #[doc(hidden)]
+    /// Send a transaction and return until the transaction has been finalized or rejected.
+    fn _process_instructions(
+        &mut self,
+        _instructions: &[Instruction],
+    ) -> trident_svm::prelude::solana_svm::transaction_processor::LoadAndExecuteSanitizedTransactionsOutput;
+}
+use solana_sdk::account::AccountSharedData;
+use solana_sdk::clock::Clock;
+use solana_sdk::hash::Hash;
+use solana_sdk::instruction::Instruction;
+use solana_sdk::pubkey::Pubkey;
+use solana_sdk::signer::Signer;
+use solana_sdk::sysvar::Sysvar;
+
+use trident_config::TridentConfig;
+
+use trident_svm::trident_svm::TridentSVM;
+use trident_svm::types::trident_account::TridentAccountSharedData;
+#[cfg(any(feature = "syscall-v1", feature = "syscall-v2"))]
+use trident_svm::types::trident_entrypoint::TridentEntrypoint;
+use trident_svm::types::trident_program::TridentProgram;
+
+use crate::traits::FuzzClient;
+
+impl FuzzClient for TridentSVM {
+    #[cfg(any(feature = "syscall-v1", feature = "syscall-v2"))]
+    fn deploy_entrypoint(&mut self, _program: TridentEntrypoint) {
+        self.deploy_entrypoint_program(&_program);
+    }
+
+    fn deploy_program(&mut self, program: TridentProgram) {
+        self.deploy_binary_program(&program);
+    }
+
+    #[doc(hidden)]
+    fn new_client() -> Self {
+        let config = TridentConfig::new();
+        let program_binaries =
+            config
+                .programs()
+                .iter()
+                .fold(Vec::new(), |mut sbf_programs, config_program| {
+                    let target = TridentProgram::new(
+                        config_program.address,
+                        config_program.upgrade_authority,
+                        config_program.data.clone(),
+                    );
+
+                    sbf_programs.push(target);
+                    sbf_programs
+                });
+
+        let permanent_accounts =
+            config
+                .accounts()
+                .iter()
+                .fold(Vec::new(), |mut permanent_accounts, config_account| {
+                    let account = TridentAccountSharedData::new(
+                        config_account.pubkey,
+                        config_account.account.clone(),
+                    );
+                    permanent_accounts.push(account);
+                    permanent_accounts
+                });
+
+        let mut svm_builder = TridentSVM::builder();
+        svm_builder.with_syscalls_v1();
+        svm_builder.with_syscalls_v2();
+        svm_builder.with_sbf_programs(program_binaries);
+        svm_builder.with_permanent_accounts(permanent_accounts);
+
+        if std::env::var("TRIDENT_FUZZ_DEBUG_PATH").is_ok()
+            && std::env::var("TRIDENT_FUZZ_DEBUG").is_ok()
+        {
+            let debug_path =
+                std::env::var("TRIDENT_FUZZ_DEBUG_PATH").unwrap_or("trident_debug.log".to_string());
+            svm_builder.with_debug_file_logs(&debug_path);
+        } else if std::env::var("TRIDENT_LOG").is_ok() {
+            svm_builder.with_cli_logs();
+        }
+
+        svm_builder.build()
+    }
+    fn warp_to_epoch(&mut self, warp_epoch: u64) {
+        let mut clock = self.get_sysvar::<Clock>();
+
+        clock.epoch = warp_epoch;
+        self.set_sysvar(&clock);
+    }
+
+    fn warp_to_slot(&mut self, warp_slot: u64) {
+        let mut clock = self.get_sysvar::<Clock>();
+
+        clock.slot = warp_slot;
+        self.set_sysvar(&clock);
+    }
+    fn warp_to_timestamp(&mut self, warp_timestamp: i64) {
+        let mut clock = self.get_sysvar::<Clock>();
+
+        clock.unix_timestamp = warp_timestamp;
+        self.set_sysvar(&clock);
+    }
+
+    fn forward_in_time(&mut self, seconds: i64) {
+        let mut clock = self.get_sysvar::<Clock>();
+
+        clock.unix_timestamp = clock.unix_timestamp.saturating_add(seconds);
+        self.set_sysvar(&clock);
+    }
+
+    fn set_account_custom(&mut self, address: &Pubkey, account: &AccountSharedData) {
+        self.set_account(address, account, false);
+    }
+
+    fn payer(&self) -> solana_sdk::signature::Keypair {
+        self.get_payer()
+    }
+
+    fn get_account(&mut self, key: &Pubkey) -> AccountSharedData {
+        trident_svm::trident_svm::TridentSVM::get_account(self, key).unwrap_or_default()
+    }
+
+    fn get_last_blockhash(&self) -> Hash {
+        panic!("Not yet implemented for TridentSVM");
+    }
+
+    #[doc(hidden)]
+    fn _process_instructions(
+        &mut self,
+        instructions: &[Instruction],
+    ) -> trident_svm::prelude::solana_svm::transaction_processor::LoadAndExecuteSanitizedTransactionsOutput{
+        // there should be at least 1 RW fee-payer account.
+        // But we do not pay for TX currently so has to be manually updated
+        // tx.message.header.num_required_signatures = 1;
+        // tx.message.header.num_readonly_signed_accounts = 0;
+        let tx = solana_sdk::transaction::Transaction::new_with_payer(
+            instructions,
+            Some(&self.payer().pubkey()),
+        );
+
+        self.process_transaction_with_settle(tx)
+    }
+
+    fn get_sysvar<T: Sysvar>(&self) -> T {
+        trident_svm::trident_svm::TridentSVM::get_sysvar::<T>(self)
+    }
+}

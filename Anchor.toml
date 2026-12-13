@@ -11,10 +11,13 @@ skip-lint = false
 clink = "8Sfb2T7Mg5hwUgH5cWUkrY9THvfZNYCDjTyUVRGcdcnJ"
 
 [provider]
-cluster = "localnet"
-wallet = "~/.config/solana/id.json"
+cluster = "devnet"
+wallet = "~/.config/solana/dev-wallet.json"
 
 [scripts]
 test = "yarn test"
+
+[programs.devnet]
+clink = "8Sfb2T7Mg5hwUgH5cWUkrY9THvfZNYCDjTyUVRGcdcnJ"
 
 [hooks]
